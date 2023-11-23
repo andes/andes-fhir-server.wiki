@@ -1,10 +1,15 @@
-## Consultas
+## IMPLEMENTACIÓN FHIR (HL7)
+Se trata de una interfaz para la implementación del estándar FHIR (V4.0.0) usando [@asymmetrik/node-fhir-server-core](https://github.com/Asymmetrik/node-fhir-server-core#profiles).
 
+### ¿Qué es FHIR?
+Los recursos de interoperabilidad para atención médica rápida (FHIR) (https://www.hl7.org/fhir/) son un estándar de datos de atención médica con una interfaz de programación de aplicaciones (API) para representar e intercambiar registros de salud electrónicos (HCE). 
 
-### URL: https://fhir.andes.gob.ar/4_0_0/practitioner/ 
-### METODO: GET
+### RECURSO: **Practitioner** (Doc: [https://www.hl7.org/fhir/practitioner.html](https://www.hl7.org/fhir/practitioner.html))
 
-### Parámetros para filtrar una consulta por practitioner
+#### URL: https://fhir.andes.gob.ar/4_0_0/practitioner/ 
+#### METODO: GET
+
+#### Parámetros para filtrar una consulta por practitioner
 <google-sheets-html-origin>
 
 Nombre | Tipo | Descripción |  
@@ -20,9 +25,11 @@ identifier | token | Identificador del profesional según token | Descripción
   |   | \|_documento_ | Documento del profesional
 </google-sheets-html-origin>
 
-### Ejemplos de uso
+#### Ejemplos de uso
 * https://fhir.andes.gob.ar/4_0_0/practitioner/?identifier=http://www.renaper.gob.ar|1834756
 * https://fhir.andes.gob.ar/4_0_0/practitioner/?identifier=andes.gob.ar/matriculaciones|101010@1
 
-Observaciones: Requiere el uso de un JWT Token
+Observaciones: Requiere enviar un JWT Token en los "Headers" de la solicitud.
+
+
 
