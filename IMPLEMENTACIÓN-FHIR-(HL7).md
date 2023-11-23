@@ -33,4 +33,77 @@ Observaciones: Requiere enviar un JWT Token en los "Headers" de la solicitud.
 
 
 #### Ejemplo de resultado
-``
+```javascript
+[
+    {
+        "resourceType": "Practitioner",
+        "identifier": [
+            {
+                "system": "http://www.renaper.gob.ar/dni",
+                "value": "99999999"
+            },
+            {
+                "system": "https://seti.afip.gob.ar/padron-puc-constancia-internet/ConsultaConstanciaAction.do",
+                "value": "27999999998"
+            }
+        ],
+        "active": true,
+        "name": [
+            {
+                "family": [
+                    "APELLIDO"
+                ],
+                "given": [
+                    "NOMBRE"
+                ]
+            }
+        ],
+        "address": [
+            {
+                "line": [
+                    "SAN MARTIN N°23"
+                ],
+                "city": "Neuquén",
+                "state": "Neuquén",
+                "postalCode": "8300",
+                "country": "Argentina"
+            },
+            {
+                "line": [
+                    "RIVADAVIA N 1223"
+                ],
+                "city": "Neuquén",
+                "state": "Neuquén",
+                "postalCode": "8309",
+                "country": "Argentina"
+            }
+        ],
+        "gender": "female",
+        "birthDate": "1935-04-10T04:00:00.000Z",
+        "qualification": [
+            {
+                "identifier": [
+                    {
+                        "system": "https://www.saludneuquen.gob.ar/matriculacionGrado",
+                        "value": "FARMACEUTICO"
+                    }
+                ],
+                "code": {
+                    "coding": [
+                        {
+                            "system": "http://www.saludneuquen.gob.ar/fiscalizacion.html",
+                            "code": 4,
+                            "display": "Grado Universitario"
+                        }
+                    ],
+                    "text": 62 /* Corresponde al número de matrícula */
+                },
+                "period": { /* Periodo de vigencia de la matricula */
+                    "start": "2019-03-27T14:31:11.346Z",
+                    "end": "2024-04-10T03:00:00.000Z"
+                }
+            }
+        ]
+    }
+]
+```
