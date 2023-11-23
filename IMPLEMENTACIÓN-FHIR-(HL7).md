@@ -26,10 +26,11 @@ identifier | token | Identificador del profesional según token | Descripción
 </google-sheets-html-origin>
 
 #### Ejemplos de uso
-* https://fhir.andes.gob.ar/4_0_0/practitioner/?identifier=http://www.renaper.gob.ar|1834756
-* https://fhir.andes.gob.ar/4_0_0/practitioner/?identifier=andes.gob.ar/matriculaciones|101010@1
+* https://fhir.andes.gob.ar/4_0_0/practitioner/?active=false&identifier=http://www.renaper.gob.ar|99999999
+* https://fhir.andes.gob.ar/4_0_0/practitioner/?active=false&identifier=andes.gob.ar/matriculaciones|101010@1
 
 Observaciones: Requiere enviar un JWT Token en los "Headers" de la solicitud.
 
 
-
+#### Ejemplo de resultado
+``
