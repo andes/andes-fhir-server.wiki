@@ -98,7 +98,7 @@ Observaciones: Requiere enviar un JWT Token en los "Headers" de la solicitud.
                     ],
                     "text": 89798 /* Corresponde al número de matrícula */
                 },
-                "period": { /* Periodo de vigencia de la matricula */
+                "period": { /* Periodo de vigencia de la matrícula */
                     "start": "2019-03-27T14:31:11.346Z",
                     "end": "2024-04-10T03:00:00.000Z"
                 }
