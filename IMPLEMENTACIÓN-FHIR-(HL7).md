@@ -96,7 +96,7 @@ Observaciones: Requiere enviar un JWT Token en los "Headers" de la solicitud.
                             "display": "Grado Universitario"
                         }
                     ],
-                    "text": 62 /* Corresponde al número de matrícula */
+                    "text": 89798 /* Corresponde al número de matrícula */
                 },
                 "period": { /* Periodo de vigencia de la matricula */
                     "start": "2019-03-27T14:31:11.346Z",
