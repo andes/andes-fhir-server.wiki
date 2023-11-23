@@ -1,4 +1,9 @@
 ## Consultas
+
+
+### URL: https://fhir.andes.gob.ar/4_0_0/practitioner/ 
+### METODO: GET
+
 ### Parámetros para filtrar una consulta por practitioner
 <google-sheets-html-origin>
 
@@ -14,3 +19,10 @@ identifier | token | Identificador del profesional según token | Descripción
   |   | `http://www.renaper.gob.ar`\|_documento_ | Documento del profesional
   |   | \|_documento_ | Documento del profesional
 </google-sheets-html-origin>
+
+### Ejemplos de uso
+* https://fhir.andes.gob.ar/4_0_0/practitioner/?identifier=http://www.renaper.gob.ar|1834756
+* https://fhir.andes.gob.ar/4_0_0/practitioner/?identifier=andes.gob.ar/matriculaciones|101010@1
+
+Observaciones: Requiere el uso de un JWT Token
+
