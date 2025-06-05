@@ -6,8 +6,7 @@ Los recursos de interoperabilidad para atención médica rápida (FHIR) (https:/
 
 ### RECURSO: **Practitioner** (Doc: [https://www.hl7.org/fhir/practitioner.html](https://www.hl7.org/fhir/practitioner.html))
 
-#### URL: https://fhir.andes.gob.ar/4_0_0/practitioner/ 
-#### METODO: GET
+El servicio que actúa como fuente auténtica de datos de profesionales está accesible mediante el Portal de Integrabilidad de la Provincia del Neuquén. Es posible consultar el cátalogo disponible en el siguiente link: [Acceso Portal de Integrabilidad](https://optic.neuquen.gov.ar/integrabilidad/)
 
 #### Parámetros para filtrar una consulta por practitioner
 <google-sheets-html-origin>
@@ -24,12 +23,6 @@ identifier | token | Identificador del profesional según token
   |   | `http://www.renaper.gob.ar`\;_DNI_ | DNI del profesional
   |   | \;_DNI_ | DNI del profesional
 </google-sheets-html-origin>
-
-#### Ejemplos de uso
-* https://fhir.andes.gob.ar/4_0_0/practitioner/?active=true&identifier=http://www.renaper.gob.ar|99999999
-* https://fhir.andes.gob.ar/4_0_0/practitioner/?active=true&identifier=andes.gob.ar/matriculaciones|101010@1
-
-Observaciones: Requiere enviar un JWT Token en los "Headers" de la solicitud.
 
 
 #### Ejemplo de resultado
