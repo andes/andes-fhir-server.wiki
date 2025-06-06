@@ -23,7 +23,7 @@ Un sistema de validación consulta el recurso **Practitioner** para verificar qu
   "qualification": [{ "code": { "text": "Médica Clínica" } }]
 }`
 ```
-### Recurso Patient (Paciente) ([Ir a detalle](https://github.com/andes/andes-fhir-server/wiki/RECURSO:-Practitioner))
+### Recurso Patient (Paciente) ([Ir a detalle](https://github.com/andes/andes-fhir-server/wiki/RECURSO:-Patient))
 
 Ejemplo de uso:
 Un hospital registra un nuevo paciente con sus datos básicos para iniciar una historia de salud.
