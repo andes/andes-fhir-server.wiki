@@ -4,9 +4,10 @@ Se trata de una interfaz para la implementación del estándar FHIR (V4.0.0) usa
 ### ¿Qué es FHIR?
 Los recursos de interoperabilidad para atención médica rápida (FHIR) (https://www.hl7.org/fhir/) son un estándar de datos de atención médica con una interfaz de programación de aplicaciones (API) para representar e intercambiar registros de salud electrónicos (HCE). 
 
-### RECURSO: **Practitioner** (Doc: [https://www.hl7.org/fhir/practitioner.html](https://www.hl7.org/fhir/practitioner.html))
+### RECURSO: **Practitioner** - Profesional de la salud (Doc: [https://www.hl7.org/fhir/practitioner.html](https://www.hl7.org/fhir/practitioner.html))
+Define los datos de un individuo que provee atención médica (médico, enfermero, técnico, etc).
 
-El servicio que actúa como fuente auténtica de datos de profesionales está accesible mediante el Portal de Integrabilidad de la Provincia del Neuquén. Es posible consultar el cátalogo disponible en el siguiente link: [Acceso Portal de Integrabilidad](https://optic.neuquen.gov.ar/integrabilidad/)
+El servicio que actúa como fuente auténtica de datos de profesionales está accesible mediante el Portal de Integrabilidad de la Provincia del Neuquén. Es posible consultar el cátalogo disponible en el siguiente link: [Acceso Portal de Integrabilidad](https://optic.neuquen.gov.ar/integrabilidad/).
 
 #### Parámetros para filtrar una consulta por practitioner
 <google-sheets-html-origin>
